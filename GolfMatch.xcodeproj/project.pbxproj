@@ -1,0 +1,485 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		031807A40DFC6EF105B8404D /* MatchDetailView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7B393727ECD6AA6911879A94 /* MatchDetailView.swift */; };
+		077EB241525D7D396CB4A2A6 /* EditProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAEED8A3AA6B1B9436791F31 /* EditProfileView.swift */; };
+		0B5ADB89FEE4BF56FBBCFB18 /* CourseInfoBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 4B1A95CD76ECD6A5CB062B7B /* CourseInfoBadge.swift */; };
+		0FC16A30F5B42C88B2CD8D6C /* ProfileView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 23DC878347D5C817FE4C29A9 /* ProfileView.swift */; };
+		11717CB28C05BA3621886D8B /* MockData.swift in Sources */ = {isa = PBXBuildFile; fileRef = D3EE60DEAA9019B4B9917966 /* MockData.swift */; };
+		2246E3C48E0682DADB56B33B /* MatchesListView.swift in Sources */ = {isa = PBXBuildFile; fileRef = C717131AB58826B801246902 /* MatchesListView.swift */; };
+		2699E3C83DE8010BCD9D8443 /* SwipeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1F213773D9895D135B1EE46D /* SwipeView.swift */; };
+		2F556131EDD69750E9C213C2 /* HandicapBadge.swift in Sources */ = {isa = PBXBuildFile; fileRef = 25E003F80F76033C1E2983B8 /* HandicapBadge.swift */; };
+		3437BFFCCDB0113479FD6D48 /* GolferCardView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D2D9F2EDEC8E456FD53217B /* GolferCardView.swift */; };
+		4512B90B6BD07A5361E2C7BC /* LoginView.swift in Sources */ = {isa = PBXBuildFile; fileRef = E2A7D41AF64252684F59BCBD /* LoginView.swift */; };
+		4C27D6CF11968663CFD1178E /* ChatView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 1D6F0B40DE63F4AA0A30FD5F /* ChatView.swift */; };
+		5569126B70AB3123F0537573 /* GolfMatchApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = D714D3EA296819CCEEB03A45 /* GolfMatchApp.swift */; };
+		56A08FF594E9C31B0C862B61 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 0032D88D98E40F1BE3D7B988 /* Assets.xcassets */; };
+		58C7AEC0D7303D7908B52F53 /* SwipeViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = EE901E470658F09CA63C4CC6 /* SwipeViewModel.swift */; };
+		6DC32ED66CF1ABD6CCECBFF8 /* WelcomeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 65847DFFF4375D5A6A174541 /* WelcomeView.swift */; };
+		7422C398F49B2E682F4C440C /* GolferProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = D070EECDD363A1F165E47332 /* GolferProfile.swift */; };
+		7D231CB19763BCFDCAD217E1 /* Color+Theme.swift in Sources */ = {isa = PBXBuildFile; fileRef = B6F5B6EA0D87CB74714EB6D2 /* Color+Theme.swift */; };
+		9746A2D7E9F256D3AA637234 /* SignUpView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D4F16F443D13A99FE7378B6 /* SignUpView.swift */; };
+		9E22503E17C7F54DD96C533E /* ProfileSetupView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 07A4B5784E87390CBF083A14 /* ProfileSetupView.swift */; };
+		AC304389FDE15B5ECC8F0E38 /* MainTabView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 3728C65F37411AEA2EF0C48F /* MainTabView.swift */; };
+		ADF565A69915A0C88A0428B9 /* MatchesViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = 6D0FEFE71802205A894C6932 /* MatchesViewModel.swift */; };
+		C97551102ED9B96550FEFEA0 /* Match.swift in Sources */ = {isa = PBXBuildFile; fileRef = 871647AB6B639BA58D83D49C /* Match.swift */; };
+		E51929480B7D4C5014442DCA /* ProfileViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = C93A3FFE2D243C30A66BC5B7 /* ProfileViewModel.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		0032D88D98E40F1BE3D7B988 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		07A4B5784E87390CBF083A14 /* ProfileSetupView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileSetupView.swift; sourceTree = "<group>"; };
+		1D6F0B40DE63F4AA0A30FD5F /* ChatView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ChatView.swift; sourceTree = "<group>"; };
+		1F213773D9895D135B1EE46D /* SwipeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeView.swift; sourceTree = "<group>"; };
+		23DC878347D5C817FE4C29A9 /* ProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileView.swift; sourceTree = "<group>"; };
+		25E003F80F76033C1E2983B8 /* HandicapBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = HandicapBadge.swift; sourceTree = "<group>"; };
+		3728C65F37411AEA2EF0C48F /* MainTabView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MainTabView.swift; sourceTree = "<group>"; };
+		4B1A95CD76ECD6A5CB062B7B /* CourseInfoBadge.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = CourseInfoBadge.swift; sourceTree = "<group>"; };
+		65847DFFF4375D5A6A174541 /* WelcomeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = WelcomeView.swift; sourceTree = "<group>"; };
+		6D0FEFE71802205A894C6932 /* MatchesViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesViewModel.swift; sourceTree = "<group>"; };
+		6D2D9F2EDEC8E456FD53217B /* GolferCardView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolferCardView.swift; sourceTree = "<group>"; };
+		6D4F16F443D13A99FE7378B6 /* SignUpView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SignUpView.swift; sourceTree = "<group>"; };
+		7B393727ECD6AA6911879A94 /* MatchDetailView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchDetailView.swift; sourceTree = "<group>"; };
+		871647AB6B639BA58D83D49C /* Match.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Match.swift; sourceTree = "<group>"; };
+		A5A9BC33AD47D153266B72C6 /* GolfMatch.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = GolfMatch.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B6F5B6EA0D87CB74714EB6D2 /* Color+Theme.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = "Color+Theme.swift"; sourceTree = "<group>"; };
+		C717131AB58826B801246902 /* MatchesListView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MatchesListView.swift; sourceTree = "<group>"; };
+		C93A3FFE2D243C30A66BC5B7 /* ProfileViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ProfileViewModel.swift; sourceTree = "<group>"; };
+		CAEED8A3AA6B1B9436791F31 /* EditProfileView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = EditProfileView.swift; sourceTree = "<group>"; };
+		D070EECDD363A1F165E47332 /* GolferProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolferProfile.swift; sourceTree = "<group>"; };
+		D3EE60DEAA9019B4B9917966 /* MockData.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MockData.swift; sourceTree = "<group>"; };
+		D714D3EA296819CCEEB03A45 /* GolfMatchApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = GolfMatchApp.swift; sourceTree = "<group>"; };
+		E2A7D41AF64252684F59BCBD /* LoginView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LoginView.swift; sourceTree = "<group>"; };
+		EE901E470658F09CA63C4CC6 /* SwipeViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SwipeViewModel.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXGroup section */
+		0F0BADE1EAEF704A3D447D87 /* Matches */ = {
+			isa = PBXGroup;
+			children = (
+				7B393727ECD6AA6911879A94 /* MatchDetailView.swift */,
+				C717131AB58826B801246902 /* MatchesListView.swift */,
+			);
+			path = Matches;
+			sourceTree = "<group>";
+		};
+		134BC09259263196484B7A45 /* Extensions */ = {
+			isa = PBXGroup;
+			children = (
+				B6F5B6EA0D87CB74714EB6D2 /* Color+Theme.swift */,
+			);
+			path = Extensions;
+			sourceTree = "<group>";
+		};
+		1D7B29B1DA8B98A589E00BE2 /* Models */ = {
+			isa = PBXGroup;
+			children = (
+				D070EECDD363A1F165E47332 /* GolferProfile.swift */,
+				871647AB6B639BA58D83D49C /* Match.swift */,
+			);
+			path = Models;
+			sourceTree = "<group>";
+		};
+		392C054EB48007CDFF40F76A /* Components */ = {
+			isa = PBXGroup;
+			children = (
+				4B1A95CD76ECD6A5CB062B7B /* CourseInfoBadge.swift */,
+				25E003F80F76033C1E2983B8 /* HandicapBadge.swift */,
+			);
+			path = Components;
+			sourceTree = "<group>";
+		};
+		41743D215CD84268E91FDCEE /* MockData */ = {
+			isa = PBXGroup;
+			children = (
+				D3EE60DEAA9019B4B9917966 /* MockData.swift */,
+			);
+			path = MockData;
+			sourceTree = "<group>";
+		};
+		4C7853D7EEBE077D8FA68521 /* Chat */ = {
+			isa = PBXGroup;
+			children = (
+				1D6F0B40DE63F4AA0A30FD5F /* ChatView.swift */,
+			);
+			path = Chat;
+			sourceTree = "<group>";
+		};
+		8B37E5546E4507D5693FC759 /* ViewModels */ = {
+			isa = PBXGroup;
+			children = (
+				6D0FEFE71802205A894C6932 /* MatchesViewModel.swift */,
+				C93A3FFE2D243C30A66BC5B7 /* ProfileViewModel.swift */,
+				EE901E470658F09CA63C4CC6 /* SwipeViewModel.swift */,
+			);
+			path = ViewModels;
+			sourceTree = "<group>";
+		};
+		9798ABE5E8FE0ED86A50EA59 = {
+			isa = PBXGroup;
+			children = (
+				D92820EC76EBEBA879F700FF /* GolfMatch */,
+				B4B2EE1AB61D206815903034 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		9F5174DA70C4F887E9FB57A6 /* Profile */ = {
+			isa = PBXGroup;
+			children = (
+				CAEED8A3AA6B1B9436791F31 /* EditProfileView.swift */,
+				07A4B5784E87390CBF083A14 /* ProfileSetupView.swift */,
+				23DC878347D5C817FE4C29A9 /* ProfileView.swift */,
+			);
+			path = Profile;
+			sourceTree = "<group>";
+		};
+		B4B2EE1AB61D206815903034 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				A5A9BC33AD47D153266B72C6 /* GolfMatch.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		D2C647B76DBF2997C871B1F9 /* Views */ = {
+			isa = PBXGroup;
+			children = (
+				3728C65F37411AEA2EF0C48F /* MainTabView.swift */,
+				4C7853D7EEBE077D8FA68521 /* Chat */,
+				392C054EB48007CDFF40F76A /* Components */,
+				0F0BADE1EAEF704A3D447D87 /* Matches */,
+				F1ECE3C5C8E9169675781209 /* Onboarding */,
+				9F5174DA70C4F887E9FB57A6 /* Profile */,
+				EA1C3F5F444C9AD64F8F8BBB /* Swipe */,
+			);
+			path = Views;
+			sourceTree = "<group>";
+		};
+		D92820EC76EBEBA879F700FF /* GolfMatch */ = {
+			isa = PBXGroup;
+			children = (
+				0032D88D98E40F1BE3D7B988 /* Assets.xcassets */,
+				D714D3EA296819CCEEB03A45 /* GolfMatchApp.swift */,
+				134BC09259263196484B7A45 /* Extensions */,
+				41743D215CD84268E91FDCEE /* MockData */,
+				1D7B29B1DA8B98A589E00BE2 /* Models */,
+				8B37E5546E4507D5693FC759 /* ViewModels */,
+				D2C647B76DBF2997C871B1F9 /* Views */,
+			);
+			path = GolfMatch;
+			sourceTree = "<group>";
+		};
+		EA1C3F5F444C9AD64F8F8BBB /* Swipe */ = {
+			isa = PBXGroup;
+			children = (
+				6D2D9F2EDEC8E456FD53217B /* GolferCardView.swift */,
+				1F213773D9895D135B1EE46D /* SwipeView.swift */,
+			);
+			path = Swipe;
+			sourceTree = "<group>";
+		};
+		F1ECE3C5C8E9169675781209 /* Onboarding */ = {
+			isa = PBXGroup;
+			children = (
+				E2A7D41AF64252684F59BCBD /* LoginView.swift */,
+				6D4F16F443D13A99FE7378B6 /* SignUpView.swift */,
+				65847DFFF4375D5A6A174541 /* WelcomeView.swift */,
+			);
+			path = Onboarding;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		DD47E27EE852E4A734EF2A6A /* GolfMatch */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E9586A46BF3115E9C7F0BEDE /* Build configuration list for PBXNativeTarget "GolfMatch" */;
+			buildPhases = (
+				30CADB3C989B41A755869651 /* Sources */,
+				B8A76A38BD6FBC4190598D5C /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = GolfMatch;
+			packageProductDependencies = (
+			);
+			productName = GolfMatch;
+			productReference = A5A9BC33AD47D153266B72C6 /* GolfMatch.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		50587DF0C6B1D68F6268F8D0 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1500;
+			};
+			buildConfigurationList = A4DBF76A603524B79319F077 /* Build configuration list for PBXProject "GolfMatch" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 9798ABE5E8FE0ED86A50EA59;
+			minimizedProjectReferenceProxies = 1;
+			preferredProjectObjectVersion = 77;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				DD47E27EE852E4A734EF2A6A /* GolfMatch */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		B8A76A38BD6FBC4190598D5C /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				56A08FF594E9C31B0C862B61 /* Assets.xcassets in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		30CADB3C989B41A755869651 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				4C27D6CF11968663CFD1178E /* ChatView.swift in Sources */,
+				7D231CB19763BCFDCAD217E1 /* Color+Theme.swift in Sources */,
+				0B5ADB89FEE4BF56FBBCFB18 /* CourseInfoBadge.swift in Sources */,
+				077EB241525D7D396CB4A2A6 /* EditProfileView.swift in Sources */,
+				5569126B70AB3123F0537573 /* GolfMatchApp.swift in Sources */,
+				3437BFFCCDB0113479FD6D48 /* GolferCardView.swift in Sources */,
+				7422C398F49B2E682F4C440C /* GolferProfile.swift in Sources */,
+				2F556131EDD69750E9C213C2 /* HandicapBadge.swift in Sources */,
+				4512B90B6BD07A5361E2C7BC /* LoginView.swift in Sources */,
+				AC304389FDE15B5ECC8F0E38 /* MainTabView.swift in Sources */,
+				C97551102ED9B96550FEFEA0 /* Match.swift in Sources */,
+				031807A40DFC6EF105B8404D /* MatchDetailView.swift in Sources */,
+				2246E3C48E0682DADB56B33B /* MatchesListView.swift in Sources */,
+				ADF565A69915A0C88A0428B9 /* MatchesViewModel.swift in Sources */,
+				11717CB28C05BA3621886D8B /* MockData.swift in Sources */,
+				9E22503E17C7F54DD96C533E /* ProfileSetupView.swift in Sources */,
+				0FC16A30F5B42C88B2CD8D6C /* ProfileView.swift in Sources */,
+				E51929480B7D4C5014442DCA /* ProfileViewModel.swift in Sources */,
+				9746A2D7E9F256D3AA637234 /* SignUpView.swift in Sources */,
+				2699E3C83DE8010BCD9D8443 /* SwipeView.swift in Sources */,
+				58C7AEC0D7303D7908B52F53 /* SwipeViewModel.swift in Sources */,
+				6DC32ED66CF1ABD6CCECBFF8 /* WelcomeView.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		1F2BD646DC263B41EA777953 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		A27C5C52D9FEBBAF33B0B13D /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.golfmatch.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		D23C45E0E541FB14A78036FE /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		F79113C690497031E361A239 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				CURRENT_PROJECT_VERSION = 1;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.0;
+				PRODUCT_BUNDLE_IDENTIFIER = com.golfmatch.app;
+				SDKROOT = iphoneos;
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_VERSION = 5.9;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		A4DBF76A603524B79319F077 /* Build configuration list for PBXProject "GolfMatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				1F2BD646DC263B41EA777953 /* Debug */,
+				D23C45E0E541FB14A78036FE /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		E9586A46BF3115E9C7F0BEDE /* Build configuration list for PBXNativeTarget "GolfMatch" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				A27C5C52D9FEBBAF33B0B13D /* Debug */,
+				F79113C690497031E361A239 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 50587DF0C6B1D68F6268F8D0 /* Project object */;
+}
