@@ -1,0 +1,25 @@
+# Xcode
+*.xcodeproj/
+!*.xcodeproj/project.pbxproj
+*.xcworkspace/
+!*.xcworkspace/contents.xcworkspacedata
+xcuserdata/
+DerivedData/
+*.hmap
+*.ipa
+*.dSYM.zip
+*.dSYM
+build/
+
+# macOS
+.DS_Store
+*.swp
+*~.nib
+
+# CocoaPods / SPM
+Pods/
+.build/
+
+# Misc
+*.moved-aside
+*.xcuserstate
